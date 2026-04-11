@@ -16,8 +16,7 @@
 
 ## 🛠️ Tech Stack
 Python · YOLOv8 · OpenCV · MediaPipe · Scikit-learn · 
-TensorFlow · Pandas · NumPy · MySQL · Power BI · 
-Flask · Streamlit · AWS · Git
+TensorFlow · Pandas · NumPy · MySQL · Power BI · Streamlit · AWS · Git
 
 ## 📫 Connect With Me
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://linkedin.com/in/prasin-km)
