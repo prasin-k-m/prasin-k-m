@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Prasin K M 👋
 
-<!--
-**prasin-k-m/prasin-k-m** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 AI & ML Engineer | Computer Vision | Deep Learning | Python
 
-Here are some ideas to get you started:
+## 🚀 What I Build
+- Real-time Computer Vision systems (YOLOv8 · MediaPipe · OpenCV)
+- End-to-end ML pipelines (Scikit-learn · Streamlit · Pickle)
+- Data Analytics & BI Dashboards (Power BI · Pandas · Seaborn)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Featured Projects
+| Project | Tech | Link |
+|---|---|---|
+| Smart AI Surveillance System | YOLOv8, MediaPipe, OpenCV, Flask | [View](link) |
+| Customer Churn Prediction | Scikit-learn, Streamlit, Pandas | [View](link) |
+| Health Risk Analytics | Python, Seaborn, Matplotlib | [View](link) |
+
+## 🛠️ Tech Stack
+Python · YOLOv8 · OpenCV · MediaPipe · Scikit-learn · 
+TensorFlow · Pandas · NumPy · MySQL · Power BI · 
+Flask · Streamlit · AWS · Git
+
+## 📫 Connect With Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue)](https://linkedin.com/in/prasin-km)
+📧 prasinptb175@gmail.com
