@@ -10,7 +10,7 @@
 ## 🔥 Featured Projects
 | Project | Tech | Link |
 |---|---|---|
-| Smart AI Surveillance System | YOLOv8, MediaPipe, OpenCV, Flask | [View](https://github.com/prasin-k-m/Smart_AI_Surveillance_and_Behavior_Analysis_System) |
+| Smart AI Surveillance System | YOLOv8, MediaPipe, OpenCV | [View](https://github.com/prasin-k-m/Smart_AI_Surveillance_and_Behavior_Analysis_System) |
 | Customer Churn Prediction | Scikit-learn, Streamlit, Pandas | [View](https://github.com/prasin-k-m/Subscription-Retention-Prediction) |
 | Health Risk Analytics | Python, Seaborn, Matplotlib | [View](https://github.com/prasin-k-m/Adult-Health-Parameters-and-the-Impact-of-Smoking) |
 
